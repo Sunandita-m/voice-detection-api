@@ -2,7 +2,7 @@ import requests
 import base64
 import json
 
-ENDPOINT = "http://localhost:8000/api/voice-detection"
+ENDPOINT = "http://localhost:8080/api/voice-detection"  # Changed to 8080
 API_KEY = "hackathon-win-key-2024"
 
 # Download sample_voice_1.mp3 from Google Drive link first!
